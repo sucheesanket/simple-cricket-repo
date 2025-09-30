@@ -1,0 +1,66 @@
+@font-face {
+    font-family: hitman;
+    src: url(./Komigo3D-Regular.ttf);
+}
+@font-face {
+    font-family: hitman1;
+    src: url(./Jember\ Sketch.ttf);
+}
+@font-face {
+    font-family: hitman2;
+    src: url(./SNOW\ BLUE.ttf);
+}
+@font-face {
+    font-family: hitman3;
+    src: url(./Chernobyl.otf);
+}
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-image: url(https://i.pinimg.com/1200x/ce/ed/47/ceed47d996c891b3058cacfdc1ef3cef.jpg);
+    background-size: cover;
+    background-position: top;
+    text-align: center;
+    padding-top: 200px;
+    /* transform: rotate(-90deg); */
+}
+h1{
+    
+    color:white;
+    font-family: hitman2;
+    font-size: 40px;
+    text-shadow: 2px 2px 8px black;
+
+}
+#more{
+padding: 12px 25px;
+border-radius: 8px;
+border: 2px solid white;
+background: rgba(255, 255, 255, 0.1);
+color: white;
+/* background-color: blue; */
+/* font-family: hitman1; */
+/* font-weight: 100; */
+/* height: 50px; */
+font-size: 18px;
+margin-top: 15px;
+cursor: pointer;
+backdrop-filter: blur(6px);
+transition: 0.3s;
+}
+#more:hover{
+    background-color: orange;
+    color: black;
+    transform: scale(1.1);
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.3);
+}
